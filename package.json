@@ -1,0 +1,12 @@
+{
+  "name": "tropicoqueta-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio web de Tropicoqueta con sistema de reservas que envía un email por Netlify Functions + Nodemailer.",
+  "scripts": {
+    "dev": "netlify dev"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.14"
+  }
+}
